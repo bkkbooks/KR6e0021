@@ -8,6 +8,7 @@ body:
   hash: sha256:b47fec2b0ccef2c6b45f151ede48659f718abb6b2ae50b3e0a7c004203b13b32
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經疏鈔會本第十二之一　假九, id: KR6e0021_L_12a-juan-start, juan_n: 12a, jhead: 大方廣佛華嚴經疏鈔會本第十二之一　假九}
+  - {type: 'cbeta:mulu', offset: 27, content: 如來名號品第七, id: KR6e0021_L_12a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10573, content: 大方廣佛華嚴經䟽鈔會本第十二之一, id: KR6e0021_L_12a-juan-end, juan_n: 12a, jhead: 大方廣佛華嚴經䟽鈔會本第十二之一}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
@@ -17,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:bfa062452f1eb49259e23fd33a99a5cc23529fada08b2f7f0f038abd1bea5f93
+hash: sha256:203154f919f27cc314b32a6c32e0cebc5a3c883487eb61909cb7af45761a19a3

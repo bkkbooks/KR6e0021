@@ -8,6 +8,7 @@ body:
   hash: sha256:26f67442b8d725772b8bab8b391dd3b897c7ba2acd89b642d65b30a635373bf1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經䟽鈔會本第六之一　橫七, id: KR6e0021_L_6a-juan-start, juan_n: 6a, jhead: 大方廣佛華嚴經䟽鈔會本第六之一　橫七}
+  - {type: 'cbeta:mulu', offset: 27, content: 如來現相品第二, id: KR6e0021_L_6a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13632, content: 大方廣佛華嚴經䟽鈔會本第六之一, id: KR6e0021_L_6a-juan-end, juan_n: 6a, jhead: 大方廣佛華嚴經䟽鈔會本第六之一}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
@@ -17,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:d7a40b4d89611d0301a5208a983b74e8c2b93c3de2fb5b05dc00e6c166559def
+hash: sha256:9ac21519bd6dc397808678a269d8046f952afe13f4d2c448bd159f84afc56346

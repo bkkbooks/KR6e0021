@@ -8,6 +8,7 @@ body:
   hash: sha256:b0168deca7dfff749521d6e4a48b296eac0cc66366be9c61b9011a8b01ae64bd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經䟽鈔會本第七之二　假一, id: KR6e0021_L_7b-juan-start, juan_n: 7b, jhead: 大方廣佛華嚴經䟽鈔會本第七之二　假一}
+  - {type: 'cbeta:mulu', offset: 7910, content: 世界成就品第四, id: KR6e0021_L_7b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17664, content: 大方廣佛華嚴經䟽鈔會本第七之二, id: KR6e0021_L_7b-juan-end, juan_n: 7b, jhead: 大方廣佛華嚴經䟽鈔會本第七之二}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
@@ -17,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:9630a9dd1e228c94cd048ec3aa48bf267e06e7e44b9f2e7022bd18b94e373a09
+hash: sha256:7ff9e0ef07cdbdd16c3ee9e3f11a37ffe8d4b678f1537cc007d5ade322e1c78a

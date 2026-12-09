@@ -8,7 +8,9 @@ body:
   hash: sha256:6e289f0c73f5c05330e2898bd8859184e8ba293b0dff153b898da02fcff0a6d6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經䟽鈔會本第十二之三　途一, id: KR6e0021_L_12c-juan-start, juan_n: 12c, jhead: 大方廣佛華嚴經䟽鈔會本第十二之三　途一}
+  - {type: 'cbeta:mulu', offset: 27, content: 四聖諦品第八, id: KR6e0021_L_12c-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11843, content: 大方廣佛華嚴經䟽鈔會本第十二之三, id: KR6e0021_L_12c-juan-end, juan_n: 12c, jhead: 大方廣佛華嚴經䟽鈔會本第十二之三}
+  - {type: 'cbeta:mulu', offset: 11964, content: 第十三之一, id: KR6e0021_L_12c-mulu-2, 'n': 13a, mulu_type: 卷}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
   edition:
@@ -17,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:72ac1f269774fd831c5958b6197713e535da5adadbd61ef4653cf801c2bf6d30
+hash: sha256:67933b64aaec67b5eb9d4e6c5ffcd397df36cecfb83f7ec8554f18a8efea4728

@@ -8,6 +8,7 @@ body:
   hash: sha256:3fd7737541a0189a29eb42fd908566a974dbd943b53c29289dfb3eee81d24751
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經疏鈔會本第十六之二　滅八, id: KR6e0021_L_16b-juan-start, juan_n: 16b, jhead: 大方廣佛華嚴經疏鈔會本第十六之二　滅八}
+  - {type: 'cbeta:mulu', offset: 27, content: 須彌頂上偈讚品第十四, id: KR6e0021_L_16b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9619, content: 大方廣佛華嚴經䟽鈔會本第十六之二, id: KR6e0021_L_16b-juan-end, juan_n: 16b, jhead: 大方廣佛華嚴經䟽鈔會本第十六之二}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
@@ -17,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:ee63cdde499e61fd008d667adc120691b9a55a69edd53f634a4aab9e40de173b
+hash: sha256:ebffa4ffbef384329ef594b44dba38388b7198bc59424af1b63859118be2cdd0

@@ -8,6 +8,7 @@ body:
   hash: sha256:5ce25755bba6cde66299a71916613529c5b345564130a02617c1ad7d93afec95
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大方廣佛華嚴經䟽鈔會本第七之一　橫十, id: KR6e0021_L_7a-juan-start, juan_n: 7a, jhead: 大方廣佛華嚴經䟽鈔會本第七之一　橫十}
+  - {type: 'cbeta:mulu', offset: 27, content: 普賢三昧品第三, id: KR6e0021_L_7a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8068, content: 大方廣佛華嚴經疏鈔會本第七之一, id: KR6e0021_L_7a-juan-end, juan_n: 7a, jhead: 大方廣佛華嚴經疏鈔會本第七之一}
 metadata:
   title: 大方廣佛華嚴經疏鈔會本
@@ -17,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L130/L130n1557.xml
     old_id: L130n1557
-hash: sha256:d6c5a90475624dec348ea4d9a897b1255474c3ef0c8e4e472148cf7b2b504864
+hash: sha256:77e95608f8557927c87a6b0f5df965e784b3cb0778ffe7430ccf89540e7835ac
